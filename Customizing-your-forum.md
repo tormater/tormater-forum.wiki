@@ -1,10 +1,10 @@
 ## Customizing your forum
 Here's a short guide on how you can customize your forum to match your brand/site.<br/>
-First, here's how you can customize the color of your forum:<br/>
+### Setting a color
 Go to your admin panel, select the radio button next to _New color_, then use the color picker to set a color.<br/>
 ![image](https://user-images.githubusercontent.com/115832947/221003930-4b100c7c-55da-4650-810e-5f65deed7476.png)<br/>
 Then, at the bottom of the page, click _Change settings_.<br/>
-Next, here's how you can add an image to your forum's header.<br/>
+### Adding an image to your forum's header
 Navigate to your site via FTP.<br/>
 ![image](https://user-images.githubusercontent.com/115832947/221004866-009c38f6-2685-4ea7-8f60-ee021843d975.png)<br/>
 Then, navigate to the assets directory, and upload your image as _forumLogo.(png/jpg/gif/svg)_.<br/>
