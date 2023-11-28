@@ -1,4 +1,4 @@
-Notice: Templates have not been fully implemented in the software yet. Some features may not work as intended.
+> Notice: Templates have not been fully implemented in the software yet. Some features may not work as intended.
 
 Templates are HTML documents, with no content, to serve as a basis for the forum's pages.  
 Templates use special symbols to tell the forum what to replace. Most templates have a data array, which replaces `[[ NAME ]]` with the value of `NAME` in the array. Templates can also load specific other templates, such as the header or footer.   
