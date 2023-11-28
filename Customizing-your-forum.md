@@ -1,4 +1,3 @@
-## Customizing your forum
 Here's a short guide on how you can customize your forum to match your brand/site.<br/>
 ### Setting a color
 Go to your admin panel, select the radio button next to _New color_, then use the color picker to set a color.<br/>
