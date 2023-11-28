@@ -1,4 +1,3 @@
-# Templates
 Notice: Templates have not been fully implemented in the software yet. Some features may not work as intended.
 
 Templates are HTML documents, with no content, to serve as a basis for the forum's pages.  
