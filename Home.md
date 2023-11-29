@@ -9,6 +9,7 @@
 - [Functions](https://github.com/tormater/tormater-forum/wiki/Functions)
 - [Templates](https://github.com/tormater/tormater-forum/wiki/Templates)
 - [Creating extensions](https://github.com/tormater/tormater-forum/wiki/Creating-extensions)
+- [Database structure](https://github.com/tormater/tormater-forum/wiki/Database-structure)
 
 
 
