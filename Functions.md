@@ -22,9 +22,9 @@ genURL(string $page)
 ```
 Returns a URL for a specific `$page`.
 ```php
-message(string $content)
+message(string $content, $return=false)
 ```
-Returns an HTML alert message with `$content` inside.
+Echoes or returns an HTML alert message with `$content` inside, depending on whether the second parameter is true or false.
 
 ```php
 relativeTime(int $timestamp)
