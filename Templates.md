@@ -35,3 +35,6 @@ echo $template->render("templates/template_example.html", $data);
   <body>[[ text ]]</body>
 <html>
 ```
+## In themes
+You can override default templates in skins by adding them to a `templates/` folder inside the theme.<br>
+For example, if you wanted to override `templates/header/header.html`, you would place it in `/themes/YourThemeName/templates/header/header.html`.
