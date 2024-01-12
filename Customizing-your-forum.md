@@ -10,4 +10,6 @@ Then, navigate to the assets directory, and upload your image as _forumLogo.(png
 ![image](https://user-images.githubusercontent.com/115832947/221005402-0cc84a3b-12f7-4e0a-9419-7c89c56062e8.png)<br/>
 Make sure your logo is reasonably sized! (at least 80px high), otherwise it won't take up very much space on screen:<br/>
 ![image](https://user-images.githubusercontent.com/115832947/221005768-8a291fc7-2354-44d9-b629-81a265b70fb0.png)<br/>
+### Customizing your forum's pages
+See [Templates/In Themes](https://github.com/tormater/tormater-forum/wiki/Templates#in-themes).
 
