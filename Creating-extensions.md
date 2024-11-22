@@ -21,3 +21,24 @@ In `extension.php`, add a line of code like so:
 $pages["my_custom_page"] = "extensions/extension_name/my_custom_page.php";
 ```
 This will register a page at `/my_custom_page`, that goes to your PHP file, `my_custom_page.php`.
+
+## Adding configuration
+If your extension needs to be configurable through the admin panel, you can add a `settings` array to your extension's manifest.
+```php
+"settings": [
+        {"id":"switch", "name":"Test Switch", "type":"bool", "default":"1"}
+]
+```
+The `id` field determines the name you will use in your extension's code.
+
+To access a setting through your extension, use the following code.
+```php
+$MyTormaterExtension = getExtensionName(__DIR__); // This ensures that the plugin works even when uploaded poorly.
+echo $extension_config[$MyTormaterExtension]["switch"]; // "switch" is the id from above.
+```
+You may have noticed the `type` field, which controls the type of the setting in the panel.
+There are currently 3 option types, which are listed below.
+
+* `bool`: On/Off switch. Values: "0" or "1"
+* `int`: Number input.   Values: Any numerical value
+* `string`: Text input.  Values: Any text value
