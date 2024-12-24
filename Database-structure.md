@@ -56,7 +56,7 @@
 | deleted          | tinyint(1) NOT NULL DEFAULT '0'                                                  | Has the user been deleted?    |
 | signature        | varchar(512) DEFAULT NULL                                                        | The user's post signature.    |
 | bio              | varchar(2048) DEFAULT NULL                                                       | The user's profile biography. |
-| avatar           | enum('none', 'png', 'jpg', 'gif') NOT NULL DEFAULT 'none'                        | The user's avatar format.     |
+| avatar           | enum('none', 'png', 'jpg', 'gif', 'webp') NOT NULL DEFAULT 'none'                        | The user's avatar format.     |
 | avataruploadtime | int unsigned DEFAULT NULL                                                        | Time of avatar upload.        |
 
 ## Login structure
