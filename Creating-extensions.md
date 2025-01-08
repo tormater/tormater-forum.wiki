@@ -41,4 +41,5 @@ There are currently 3 option types, which are listed below.
 
 * `bool`: On/Off switch. Values: "0" or "1"
 * `int`: Number input.   Values: Any numerical value
-* `string`: Text input.  Values: Any text value
+* `string`: Text input.  Values: Any text value (one line)
+* `text`: Text input.    Values: Any text value (multi-line)
