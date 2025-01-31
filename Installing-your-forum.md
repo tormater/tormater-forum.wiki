@@ -1,6 +1,7 @@
 ### Prerequisites 
-Before you install your forum, you will need to have PHP 7.4 (and up) with either `Apache 2` or `nginx` installed, as well as `MySQL`/`MariaDB`. Your PHP install must have the following extensions for Tormater Forum to work properly: `php-mysqli`, `php-gd`, `php-mbstring`.
-You may also want to enable `.htaccess` overriding if you're using Apache, however, this is optional.
+Before you install your forum, you will need to have PHP 7.4 (and up) with either `Apache 2` or `nginx` installed, as well as `MySQL`/`MariaDB`.
+<br>Your PHP install must have the following extensions for Tormater Forum to work properly: `php-mysqli`, `php-gd`, `php-mbstring`.
+<br>You may also want to enable `.htaccess` overriding if you're using Apache, however, this is optional.
 
 Once you have all of those installed, you must create a MySQL user and a database for the forum. Keep track of your MySQL user credentials--you will need them later.
 
