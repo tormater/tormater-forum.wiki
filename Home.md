@@ -4,6 +4,7 @@
 ### Webmaster guide
 - [Customizing your forum](https://github.com/tormater/tormater-forum/wiki/Customizing-your-forum)
 - [Upgrading your forum](https://github.com/tormater/tormater-forum/wiki/Upgrading-your-forum)
+- [Extending your forum](https://github.com/tormater/tormater-forum/wiki/Extending-your-forum)
 
 ### Documentation
 - [Functions](https://github.com/tormater/tormater-forum/wiki/Functions)
