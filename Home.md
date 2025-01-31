@@ -2,6 +2,7 @@
 - [BBCode post formatting](https://github.com/tormater/tormater-forum/wiki/BBCode-post-formatting)
 
 ### Webmaster guide
+- [Installing your forum](https://github.com/tormater/tormater-forum/wiki/Installing-your-forum)
 - [Customizing your forum](https://github.com/tormater/tormater-forum/wiki/Customizing-your-forum)
 - [Upgrading your forum](https://github.com/tormater/tormater-forum/wiki/Upgrading-your-forum)
 - [Extending your forum](https://github.com/tormater/tormater-forum/wiki/Extending-your-forum)
