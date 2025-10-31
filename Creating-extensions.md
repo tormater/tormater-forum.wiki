@@ -10,10 +10,15 @@ Create a `manifest.json` formatted like so:<br/>
 ```
 Next, create a file named `extension.php`. This is where your extension's code will go.
 ## Using hooks to extend the software
-Find a listener in the page you want to extend (and if there isn't one, you can make a pull request to add one), and use the `hook` function to hook your function into the listener. 
+Find a listener in the page you want to extend (and if there isn't one, you can make a pull request or an issue to add one), and use the `hook` function to hook your function into the listener. 
 ```php
 hook("hookName","functionName");
 ```
+If the hook that you'd like to use has arguments, you can access them using the `$args` array. For example:
+```php
+listener("beforeSaveConfig", $getArray, $array, $file);
+```
+`$getArray` can be accessed with `$args[0]`, `$array` can be accessed with `$args[1]`, and so on. Arguments to hooks are provided as references, so they can be modified within your extension.
 ## Adding pages 
 If your extension needs it's own custom pages, it's easy to set them in your extension.  
 In `extension.php`, add a line of code like so:
