@@ -5,7 +5,7 @@ Create a `manifest.json` formatted like so:<br/>
 {
  "title": "Extension Name",
  "author": "Your Name (supports BBCode)",
- "readme": "Extension Description (supports BBCode)"
+ "readme": "Extension Description (supports BBCode)",
  "supported_version": "cruiser-2.*" /* The forum version your extension is targeting */
 }
 ```
